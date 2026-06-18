@@ -23,7 +23,9 @@
 span {
     color: red;
 }
-
+.icon{
+    display: none;
+}
 .navbar h1 {
     padding-left: 20px;
 }
@@ -33,11 +35,6 @@ span {
     gap: 40px;
     padding-right: 15px;
 }
-
-.icon {
-    display: none;
-}
-
 .hero {
     height: 500px;
     background-image: url(news1.png);
@@ -74,4 +71,17 @@ button:hover {
     font-size: 20px;
     padding-left: 30px;
     padding-top: 15px;
+}
+@media(max-width:550px){
+    .menu{
+        display: none;
+    }
+    .icon{
+        display: block;
+        font-size: 20px;
+        padding-right: 5px;
+    }
+    .hero h1{
+        font-size: 30px;
+    }
 }
