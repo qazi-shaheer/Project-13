@@ -12,7 +12,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    position: fixed;
 }
 
 .navbar a {
@@ -42,7 +41,7 @@ span {
 
 .hero {
     height: 500px;
-    background-image: url(news1.png);
+    background-image: url(image.png);
     background-repeat: no-repeat;
     background-size: 50px;
     background-size: cover;
@@ -67,7 +66,7 @@ button:hover {
 }
 
 .hero h1 {
-    color: black;
+    color:white;
     margin-top: 170px;
     font-weight: bolder;
     font-size: 50px;
@@ -75,7 +74,7 @@ button:hover {
 }
 
 .hero p {
-    color: black;
+    color: white;
     font-size: 20px;
     padding-left: 30px;
     padding-top: 15px;
