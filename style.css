@@ -7,10 +7,12 @@
 .navbar {
     background-color: black;
     height: 70px;
+    width: 100%;
     color: white;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: fixed;
 }
 
 .navbar a {
@@ -23,11 +25,13 @@
 span {
     color: red;
 }
-.icon{
+
+.icon {
     display: none;
 }
+
 .navbar h1 {
-    padding-left: 20px;
+    padding-left: 35px;
 }
 
 .menu {
@@ -35,6 +39,7 @@ span {
     gap: 40px;
     padding-right: 15px;
 }
+
 .hero {
     height: 500px;
     background-image: url(news1.png);
@@ -54,34 +59,192 @@ span {
     border-radius: 22px;
     padding: 10px;
 }
+
 button:hover {
     background-color: red;
     color: white;
     cursor: pointer;
 }
+
 .hero h1 {
-    color:black;
+    color: black;
     margin-top: 170px;
     font-weight: bolder;
     font-size: 50px;
     padding-left: 30px;
 }
+
 .hero p {
     color: black;
     font-size: 20px;
     padding-left: 30px;
     padding-top: 15px;
 }
-@media(max-width:550px){
-    .menu{
+
+.top {
+    margin-left: 20px;
+    margin-top: 20px;
+    font-weight: bolder;
+    font-size: 40px;
+}
+
+.image1 {
+    display: flex;
+}
+
+.content1 {
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.content1 h2 {
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.content1 p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.content1 a {
+    color: darkred;
+}
+
+.image1 img {
+    height: 150px;
+    width: 200px;
+    margin-top: 30px;
+    margin-left: 20px
+}
+
+.image2 {
+    display: flex;
+}
+
+.image2 img {
+    height: 150px;
+    width: 200px;
+    margin-top: 30px;
+    margin-left: 20px
+}
+
+.image2 h2 {
+    margin-bottom: 15px;
+}
+
+.content2 {
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.content2 h2 {
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.content2 p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.content2 a {
+    color: darkred;
+}
+
+.image3 {
+    display: flex;
+}
+
+.image3 img {
+    height: 150px;
+    width: 200px;
+    margin-top: 30px;
+    margin-left: 20px
+}
+
+.content3 {
+    margin-top: 30px;
+    margin-left: 20px;
+}
+
+.content3 h2 {
+    margin-bottom: 15px;
+    text-transform: capitalize;
+    font-weight: bolder;
+    font-size: 28px;
+}
+
+.content3 p {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.content3 a {
+    color: darkred;
+}
+
+.about {
+    height: 200px;
+    width: 600px;
+    background-color: aliceblue;
+    margin-top: 20px;
+    margin-left: 17px;
+    border-radius: 20px;
+}
+
+.about h1 {
+    padding: 20px;
+}
+
+.about p {
+    padding-left: 20px;
+    text-transform: capitalize;
+}
+
+.footer {
+    background-color: black;
+    height: 70px;
+    width: 100%;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
+.footer p{
+    text-align: center;
+    padding: 10px;
+}
+
+.icon1 {
+    position: relative;
+}
+
+.icon1 img {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    right: 15px;
+    bottom: 70px;
+    border-radius: 70px;
+    position: fixed;
+}
+
+@media(max-width:550px) {
+    .menu {
         display: none;
     }
-    .icon{
+
+    .icon {
         display: block;
         font-size: 20px;
         padding-right: 5px;
     }
-    .hero h1{
+
+    .hero h1 {
         font-size: 30px;
     }
 }
